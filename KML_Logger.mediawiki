@@ -1,0 +1,19 @@
+= KML_Logger Class =
+
+This class alows us to export our game replay to a KML file. The KML contains location coordinates of the nodes and timestamps of the police and criminals.
+
+This KML file is uploaded to the Game Server when the game has ended.
+
+== Public Methods ==
+
+'''void kmlStart()''' - Init kml file and add kml resources
+
+'''void addPlaceMark(String id, String location)''' - add placemark at location
+
+'''void addEdgePlacemark(Point3D src, Point3D dest)''' - add edge placemark at location
+
+'''void kmlEnd()''' - close kml file
+
+== Constructors == 
+
+'''KML_Logger(int stage)''' - init kml according to stage
