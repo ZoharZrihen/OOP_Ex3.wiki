@@ -1,0 +1,17 @@
+= Class Robot = 
+
+This class represents a police car. It contains a key (id), location , speed ,score and destination.
+
+== Contructors ==
+
+'''Robot(JSONObject str) ''' - init robot from JSON
+
+'''public Robot(int id,int src,int speed,Point3D p)'''
+
+== Public Methods ==
+
+'''int getDest()''' - current robot dest, -1 represents idle
+
+'''int getKey()''' - robot id
+
+''' Point3D getLocation()''' - robot location
