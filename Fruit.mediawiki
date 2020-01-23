@@ -1,0 +1,25 @@
+= Class Fruit =
+
+This class represents a fruit (prisoner/criminal) in the game.
+It contains a location(2D),Value. 
+We use those values to calculate the fruit's location and assign it to an edge, and later calculate the shortest path to it.
+
+== Public Methods == 
+
+=== Getters and Setters ===
+
+'''edge_data getEdge()''' - returns fruit's edge
+
+'''Point3D getLocation()''' - returns fruit's location
+
+''' int getType() ''' - returns type (1/-1 : criminal/prisoner)
+
+''' setEdge(edge_data edge)''' - set edge accoring to fruit type
+
+=== C'tors ===
+
+'''public Fruit(JSONObject str)''' - c'tor for fruit from JSON recived from server
+
+'''public Fruit()''' - empty c'tor initialize fruit in location 0
+
+'''public Fruit(Fruit f)''' - copy c'tor
