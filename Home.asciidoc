@@ -1,0 +1,7 @@
+= Welcome To The Maze OF Waze Game Project
+
+In this game project our goal is to control the police force and capture as many prisoners and criminals, at a limited time.
+
+To solve this problem we implement a Directed Weighted Graph, and we calculate the shortest path using Dijkstra algorithm.
+
+image::https://i.imgur.com/HPCJD8k.png[a]
