@@ -1,0 +1,5 @@
+= Class SimpleDB =
+
+This class represents a simple example of using MySQL Data-Base.
+We use it to get the logs from the game server and present user scores.
+
