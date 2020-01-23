@@ -1,0 +1,23 @@
+= Zone Class =
+
+This class represents our local game zone. It contains lists of fruits, robots and the game's graph.
+
+We use it to manage the JSON strings received from the server and stores the data in array lists for easier access.
+
+== Public Methods ==
+
+'''ArrayList<Robot> getRobots()''' - returns list of robots
+
+'''void setFruits(List<String> fr)''' - set fruits from JSON
+
+'''void setRobots(List<String> robots)''' - set robots from JSON
+
+'''ArrayList<Fruit> getFruits()''' - returns list of fruits
+
+'''DGraph getGraph()''' - returns game graph
+
+'''game_service getGame()''' - returns current game
+
+== Constructors ==
+
+'''Zone(game_service game)''' - recives a game client, add local fruits and graph
